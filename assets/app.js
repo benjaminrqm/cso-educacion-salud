@@ -34,8 +34,7 @@
       </div>
     </div></header>
     <nav class="menu"><div class="wrap">
-      <a href="#">Especialidades</a><a href="#">Exámenes e imágenes</a><a href="#">Kinesiología</a>
-      <a href="#">Urgencia</a><a href="#">Convenios</a><a href="index.html" class="activo">Educación en salud</a><a href="#">Nosotros</a>
+      <a href="index.html" class="activo">Educación en salud</a>
     </div></nav>`;
   }
 
