@@ -21,10 +21,10 @@ window.ARTICULOS = [
     lectura: 4,
     imagen: "",
     especialista: {
-      nombre: "Francisca [apellido]",
-      cargo: "Nutricionista",
-      especialidad: "Nutrición",
-      foto: ""
+      nombre: "Francisca Carreño",
+      cargo: "Nutricionista deportiva",
+      especialidad: "Nutrición deportiva",
+      foto: "img/especialistas/francisca-carreno.jpg"
     },
     cuerpo: [
       { h: "¿Te ha pasado?" },
