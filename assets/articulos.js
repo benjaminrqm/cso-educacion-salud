@@ -135,10 +135,10 @@ window.ARTICULOS = [
     lectura: 3,
     imagen: "",
     especialista: {
-      nombre: "Gabriela [apellido]",
+      nombre: "Gabriela Catalan",
       cargo: "Nutricionista",
-      especialidad: "Nutrición",
-      foto: ""
+      especialidad: "Nutrición infantil",
+      foto: "img/especialistas/gabriela-catalan.jpg"
     },
     cuerpo: [
       { h: "¿Qué es?" },
