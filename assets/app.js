@@ -98,10 +98,6 @@
         </main>
         <aside>
           ${agendaBox()}
-          <div class="box box-claro"><h4>Próximas charlas</h4>
-            <div class="charla"><div class="fecha-box"><b>--</b><span>ene</span></div><div><p>[Tema de la charla]</p><small>[Especialista] · Presencial</small></div></div>
-            <div class="charla"><div class="fecha-box"><b>--</b><span>ene</span></div><div><p>[Tema de la charla]</p><small>[Especialista] · En línea</small></div></div>
-          </div>
         </aside>
       </div>
       ${footer()}`;
