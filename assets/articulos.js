@@ -72,7 +72,7 @@ window.ARTICULOS = [
     lectura: 3,
     imagen: "",
     especialista: {
-      nombre: "Macarena [apellido]",
+      nombre: "Macarena Goitia",
       cargo: "Nutricionista",
       especialidad: "Nutrición",
       foto: ""
