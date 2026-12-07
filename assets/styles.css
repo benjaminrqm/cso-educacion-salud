@@ -53,7 +53,7 @@ nav.menu a.activo::after{content:"";position:absolute;left:0;right:0;bottom:0;he
 
 /* Subsecciones (como el menú de Educación de salud) */
 .subsecciones{margin-top:-34px;position:relative;z-index:2}
-.subsecciones .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.subsecciones .grid{display:grid;grid-template-columns:minmax(0,300px);gap:14px}
 .sub{background:#fff;border:1px solid var(--borde);border-radius:var(--r);padding:18px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 10px 30px rgba(27,31,94,.07);transition:.2s}
 .sub:hover{transform:translateY(-2px);border-color:var(--peri)}
 .sub .ico{flex:none;width:42px;height:42px;border-radius:12px;background:var(--lavanda);color:var(--azul);display:grid;place-items:center}
@@ -177,7 +177,7 @@ footer.pie{background:var(--marino);color:#C9D0F7;padding:54px 0 26px;font-size:
 
 /* Responsive */
 @media (max-width:1020px){
-  .subsecciones .grid{grid-template-columns:repeat(3,1fr)}
+  .subsecciones .grid{grid-template-columns:minmax(0,300px)}
   .listado,.articulo{grid-template-columns:1fr}
   .sticky{position:static}
   .relacionados .grid-art{grid-template-columns:repeat(2,1fr)}
@@ -187,8 +187,8 @@ footer.pie{background:var(--marino);color:#C9D0F7;padding:54px 0 26px;font-size:
   .top,.buscar,.acciones .txt{display:none}
   header.main .wrap{height:64px}
   .logo img{height:36px}
-  .subsecciones .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
-  .sub{flex:0 0 230px;scroll-snap-align:start}
+  .subsecciones .grid{grid-template-columns:1fr}
+
   .destacado{grid-template-columns:1fr}
   .destacado .img{min-height:220px}
   .grid-art,.relacionados .grid-art{grid-template-columns:1fr}

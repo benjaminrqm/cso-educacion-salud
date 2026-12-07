@@ -44,7 +44,7 @@
     <footer class="pie"><div class="wrap">
       <div class="pie-grid">
         <div><img src="assets/logo-cso-blanco.png" alt="Clínica Sol Oriente"><p class="frase">Aquí te conocen por tu nombre, no por tu número de ficha.</p></div>
-        <div><h6>Educación en salud</h6><ul><li><a href="index.html">Artículos</a></li><li><a href="#">Banco de enfermedades</a></li><li><a href="#">Podcast</a></li><li><a href="#">Charlas y talleres</a></li><li><a href="#">Videos educativos</a></li></ul></div>
+        <div><h6>Educación en salud</h6><ul><li><a href="index.html">Artículos</a></li></ul></div>
         <div><h6>Pacientes</h6><ul><li><a href="#">Agenda tu hora</a></li><li><a href="#">Resultados de exámenes</a></li><li><a href="#">Convenios</a></li><li><a href="#">Preguntas frecuentes</a></li></ul></div>
         <div><h6>Contacto</h6><ul><li>[Dirección, Melipilla]</li><li>[Teléfono]</li><li>[Correo]</li><li>Atendemos Fonasa e Isapre</li></ul></div>
       </div>
@@ -52,7 +52,7 @@
     </div></footer>`;
   }
 
-  const imagen = (a, clase) => `<div class="img ${clase || ""}">${a.imagen ? `<img src="${esc(a.imagen)}" alt="${esc(a.titulo)}" loading="lazy">` : `<div class="ph"><span>${esc(a.categoria)}</span></div>`}</div>`;
+  const imagen = (a, clase) => `<div class="img ${clase || ""}">${a.imagen ? `<img src="${esc(a.imagen)}" alt="${esc(a.titulo)}" loading="lazy">` : `<div class="ph"></div>`}</div>`;
   const avatar = (e, size) => `<div class="avatar" style="width:${size}px;height:${size}px;font-size:${Math.round(size / 2.8)}px">${e.foto ? `<img src="${esc(e.foto)}" alt="${esc(e.nombre)}">` : iniciales(e.nombre)}</div>`;
   const meta = a => `<div class="meta"><span>${fecha(a.fecha)}</span><span>${a.lectura} min de lectura</span></div>`;
   const tagEjemplo = a => a.ejemplo ? '<span class="ejemplo-tag">Ejemplo</span>' : "";
@@ -78,11 +78,7 @@
     const orden = [...A].sort((x, y) => y.fecha.localeCompare(x.fecha));
     const cats = ["Todos", ...new Set(orden.map(a => a.categoria))];
     const subs = [
-      ["art", "Artículos", "Lee lo último de nuestros especialistas", true],
-      ["libro", "Banco de enfermedades", "Encuentra lo que necesitas saber", false],
-      ["mic", "Podcast Sol Oriente", "Escucha a nuestro equipo", false],
-      ["grupo", "Charlas y talleres", "Aprende con nuestros especialistas", false],
-      ["play", "Videos educativos", "Mira nuestro contenido", false]
+      ["art", "Artículos", "Lee lo último de nuestros especialistas", true]
     ];
     document.getElementById("app").innerHTML = `
       ${header()}
