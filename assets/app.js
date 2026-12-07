@@ -142,8 +142,11 @@
     const e = a.especialista;
     const cuerpo = a.cuerpo.map(b => {
       if (b.h) return `<h2>${esc(b.h)}</h2>`;
-      if (b.lista) return `<ul>${b.lista.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`;
-      if (b.cita) return `<blockquote>${esc(b.cita)}<footer>${avatar(e, 40)}<div>${esc(e.nombre)}<small>${esc(e.cargo)}, Clínica Sol Oriente</small></div></footer></blockquote>`;
+      const item = i => typeof i === "string" ? esc(i) : `<strong>${esc(i.b)}</strong> ${esc(i.t)}`;
+      if (b.lista) return `<ul>${b.lista.map(i => `<li>${item(i)}</li>`).join("")}</ul>`;
+      if (b.numerada) return `<ol>${b.numerada.map(i => `<li>${item(i)}</li>`).join("")}</ol>`;
+      if (b.destacado) return `<p class="destacado">${esc(b.destacado)}</p>`;
+      if (b.cita) return `<blockquote>${esc(b.cita)}<footer>${avatar(e, 40)}<div>${esc(e.nombre)}<small>${esc(e.cargo)} · Clínica Sol Oriente</small></div></footer></blockquote>`;
       return `<p>${esc(b.p)}</p>`;
     }).join("");
     const rel = A.filter(x => x.id !== a.id).slice(0, 3);
